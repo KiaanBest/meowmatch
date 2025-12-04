@@ -1,0 +1,10 @@
+{
+  "/auth/login/page": "app/auth/login/page.js",
+  "/cats/new/page": "app/cats/new/page.js",
+  "/community/page": "app/community/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/discover/page": "app/discover/page.js",
+  "/favorites/page": "app/favorites/page.js",
+  "/page": "app/page.js",
+  "/profile/page": "app/profile/page.js"
+}
